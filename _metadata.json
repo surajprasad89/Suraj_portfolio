@@ -1,0 +1,27 @@
+{
+  "hash": "fe0f9334",
+  "configHash": "7d0e897e",
+  "lockfileHash": "c028e804",
+  "browserHash": "cdefd733",
+  "optimized": {
+    "gsap": {
+      "src": "../../gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "220cd9ba",
+      "needsInterop": false
+    },
+    "gsap/ScrollTrigger": {
+      "src": "../../gsap/ScrollTrigger.js",
+      "file": "gsap_ScrollTrigger.js",
+      "fileHash": "237f732d",
+      "needsInterop": false
+    },
+    "lenis": {
+      "src": "../../lenis/dist/lenis.mjs",
+      "file": "lenis.js",
+      "fileHash": "6baec80a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

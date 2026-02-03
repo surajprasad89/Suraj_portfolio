@@ -1,0 +1,772 @@
+:root {
+  --bg-color: #e8e8e8;
+  --text-primary: #111;
+  --text-secondary: #555;
+  --accent-color: #000;
+  --card-bg: #fff;
+  --font-family: 'Inter', sans-serif;
+  --nav-border: #000;
+  --btn-text: #fff;
+  --btn-bg: #111;
+}
+
+[data-theme="dark"] {
+  --bg-color: #111;
+  --text-primary: #f5f5f5;
+  --text-secondary: #aaa;
+  --accent-color: #fff;
+  --card-bg: #222;
+  --nav-border: #fff;
+  --btn-text: #000;
+  --btn-bg: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 500;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+nav a {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 0.9rem;
+  position: relative;
+  border-top: 1px solid var(--nav-border);
+  padding-top: 0.5rem;
+  width: 150px;
+}
+
+nav a span {
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  line-height: 1.2;
+}
+
+nav a .arrow {
+  position: absolute;
+  top: 0.5rem;
+  right: 0;
+  font-size: 1rem;
+  color: var(--accent-color);
+}
+
+#theme-toggle {
+  background: none;
+  border: 1px solid var(--nav-border);
+  color: var(--text-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-left: 2rem;
+  transition: transform 0.2s;
+}
+
+#theme-toggle:hover {
+  transform: rotate(15deg);
+}
+
+/* Mobile Nav Adjustments */
+@media (max-width: 600px) {
+  nav {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    width: 45%;
+    /* 2 per row roughly */
+    font-size: 0.8rem;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav a .arrow {
+    display: none;
+  }
+
+  header {
+    align-items: center;
+  }
+
+  #theme-toggle {
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  min-height: 80vh;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+  z-index: 10;
+}
+
+.greeting {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+h1 strong {
+  font-weight: 700;
+  color: var(--accent-color);
+  display: block;
+}
+
+.role {
+  font-size: 2rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.role::before {
+  content: "";
+  display: inline-block;
+  width: 60px;
+  height: 1px;
+  background-color: #999;
+  margin-right: 1rem;
+}
+
+.sparkle {
+  font-size: 1.5rem;
+}
+
+.bio {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 90%;
+}
+
+.values {
+  list-style: none;
+  margin-bottom: 3rem;
+}
+
+.values li {
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.values li::before {
+  content: "✓";
+  margin-right: 1rem;
+  font-weight: bold;
+}
+
+.cta-group {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.btn-primary {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-link {
+  font-weight: 500;
+  border-bottom: 1px solid var(--accent-color);
+  padding-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Image Section */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 500px;
+  height: 600px;
+  max-width: 100%;
+  /* Ensure it doesn't overflow */
+  /* Adjust based on image aspect ratio */
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Or contain depending on the image */
+  /* If the user image is just a cutout, we might need no background. 
+     Assuming a rectangular photo for now, masking generally needed for "cutout" look. 
+     If the image provided is already a cutout png, this is fine. */
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+/* Decor elements */
+.circle-badge {
+  position: absolute;
+  top: 50%;
+  left: -50px;
+  width: 120px;
+  height: 120px;
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'cursive';
+  /* Placeholder for handwritten font */
+  font-size: 1.5rem;
+  transform: rotate(-15deg);
+  z-index: 5;
+}
+
+.shape-squiggle {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  width: 40px;
+  height: 80px;
+  border: 4px solid var(--accent-color);
+  border-radius: 20px;
+  /* Simplistic squiggle */
+}
+
+/* Background Blur */
+.background-blur {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  filter: blur(80px);
+  opacity: 0.3;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Marquee */
+.marquee {
+  background-color: #111;
+  color: #fff;
+  padding: 1.5rem 0;
+  overflow: hidden;
+  margin-top: -50px;
+  /* Overlap slightly */
+  z-index: 20;
+  position: relative;
+  transform: rotate(-2deg) scale(1.05);
+  /* Slight tilt like design */
+}
+
+.marquee-content {
+  display: flex;
+  gap: 2rem;
+  white-space: nowrap;
+  animation: scroll 20s linear infinite;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.separator {
+  color: #666;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Vucko Style Footer Main */
+.vucko-footer {
+  background-color: #000;
+  color: #fff;
+  padding: 3rem 4rem 2rem 4rem;
+  margin-top: 4rem;
+  position: relative;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Top Row: Logo, Location, Nav, Circle */
+.vucko-top-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 4rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.vucko-logo-small {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.vucko-location {
+  color: #888;
+}
+
+.vucko-nav-top a {
+  color: #fff;
+  margin-left: 0.3rem;
+}
+
+.vucko-circle {
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin-left: 2rem;
+}
+
+/* Main Grid: Sitemap & Socials */
+.vucko-grid-main {
+  display: flex;
+  gap: 6rem;
+  margin-bottom: 8rem;
+  /* Space before big text */
+}
+
+.vucko-col h3 {
+  font-size: 1rem;
+  color: #888;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.footer-nav,
+.social-links-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-nav a,
+.social-links-footer a {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-nav a:hover,
+.social-links-footer a:hover {
+  opacity: 1;
+}
+
+/* Big Branding */
+.footer-branding {
+  font-size: 16vw;
+  /* Massive size */
+  line-height: 0.8;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin-left: -1rem;
+  /* Visual optical alignment */
+  color: #fff;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 0;
+  pointer-events: none;
+}
+
+.tm {
+  font-size: 2rem;
+  margin-top: 2rem;
+  font-weight: 400;
+}
+
+/* Bottom Bar: Back to top & Copyright */
+.footer-bottom {
+  display: flex;
+  justify-content: flex-end;
+  /* Aligned right */
+  align-items: center;
+  gap: 4rem;
+  padding-bottom: 1rem;
+  font-size: 0.9rem;
+  margin-top: -3rem;
+  /* Pull up into the big text area like reference */
+  position: relative;
+  z-index: 10;
+}
+
+.back-to-top {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.social-icon-sm {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  /* Icons provided are colored? If yes, keep no filter if user wants original. */
+  /* User last said "darkness remove", meaning original colors. */
+}
+
+@media (max-width: 900px) {
+  .vucko-footer {
+    padding: 2rem;
+  }
+
+  .vucko-top-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .vucko-grid-main {
+    flex-direction: column;
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
+
+  .footer-branding {
+    font-size: 25vw;
+  }
+
+  .footer-bottom {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  nav {
+    margin-top: 1.5rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  nav a {
+    width: auto;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin-bottom: 3rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .role {
+    justify-content: center;
+  }
+
+  .role::before {
+    display: none;
+  }
+
+  .cta-group {
+    justify-content: center;
+  }
+
+  .hero-image-container {
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  .circle-badge {
+    left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .greeting {
+    font-size: 2rem;
+  }
+
+  .role {
+    font-size: 1.2rem;
+  }
+
+  .bio {
+    font-size: 0.9rem;
+  }
+
+  .cta-group {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .btn-primary,
+  .btn-link {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Footer Mobile */
+  /* Handled by .vucko-footer query above, removing old override */
+}
+
+/* Carousel Section */
+.carousel-section {
+  position: relative;
+  height: 900px;
+  /* Taller for grandeur */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #000;
+  /* Deep solid black */
+  perspective: 1000px;
+  padding: 4rem 0;
+}
+
+.carousel-bg-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 18vw;
+  /* Giant */
+  font-weight: 900;
+  color: #1a1a1a;
+  /* Dark gray for subtle contrast against black */
+  z-index: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  letter-spacing: -0.05em;
+  transition: opacity 0.5s ease;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+  z-index: 10;
+  /* No tilt for this specific flat-horizon look, or slight */
+  transform: rotateX(0deg);
+}
+
+.card {
+  position: absolute;
+  width: 350px;
+  /* Portrait 3:4 approx */
+  height: 480px;
+  border-radius: 24px;
+  /* XL rounded */
+  transform-style: preserve-3d;
+  cursor: grab;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  display: flex;
+  align-items: flex-end;
+  padding: 2.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
+  background: #393E46;
+  /* Requested Gray */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-size: cover;
+  background-position: center;
+  /* Removed webkit reflection for cleaner look unless requested again */
+}
+
+/* Card Content */
+.card-content {
+  color: #fff;
+  transform: translateZ(30px);
+  pointer-events: none;
+}
+
+.card-content h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 1.5rem;
+  /* Wider gap */
+  margin-top: 4rem;
+  z-index: 20;
+}
+
+.carousel-controls button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: #ccff00;
+  /* Neon Green */
+  color: #000;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, background-color 0.2s;
+  font-weight: 700;
+}
+
+.carousel-controls button:hover {
+  background: #b3e600;
+  transform: scale(1.1);
+}
+
+.view-case-btn {
+  background: white;
+  color: black;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+
+/* Show button only on active card */
+.card.active .view-case-btn {
+  opacity: 1;
+  transform: translateY(0);
+}

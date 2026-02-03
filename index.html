@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suraj Prasad - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <header>
+      <div class="logo">it's me</div>
+      <nav>
+        <a href="#">My Projects <span>See all of nice project i have done.</span><span class="arrow">↗</span></a>
+        <a href="#">About Me <span>Learn about my self what i do</span><span class="arrow">↗</span></a>
+        <a href="#">Contact me <span>surajprasad8949@gmail.com</span><span class="arrow">↗</span></a>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">
+        <span class="icon">◐</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="greeting">👋</div>
+          <h1>Hello! I'm <strong>Suraj Prasad</strong></h1>
+          <h2 class="role">Data Analyst & Developer <span class="sparkle">✦</span></h2>
+
+          <p class="bio">
+            I'm a <strong>Computer Science Engineer</strong> engaged in Data Analysis and Web Development.
+            I specialize in extracting actionable insights from data and building robust full-stack web applications.
+          </p>
+
+          <ul class="values">
+            <li>Data Cleaning, Preprocessing & Visualization</li>
+            <li>Python, MySQL, Power BI & Statistical Modeling</li>
+            <li>Full-Stack Web Development (HTML, CSS, JS)</li>
+          </ul>
+
+          <div class="cta-group">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfZpM4Z87Vtnmg5QbErIKOYMJ9SdSk3GZjam4O05dDNp1jgjg/viewform?usp=header"
+              class="btn-primary" target="_blank" rel="noopener noreferrer">Let's Talk</a>
+            <a href="/resume.pdf" class="btn-link" download>Download Resume <span>↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="image-wrapper">
+            <img src="/hero-image.png" alt="Suraj Prasad" class="hero-img" />
+            <div class="circle-badge">Hello</div>
+            <div class="shape-line"></div>
+            <div class="shape-squiggle"></div>
+          </div>
+        </div>
+
+        <div class="background-blur"></div>
+      </section>
+
+      <section class="marquee">
+        <div class="marquee-content">
+          <span>PYTHON</span> <span class="separator">✧</span>
+          <span>MYSQL</span> <span class="separator">✧</span>
+          <span>POWER BI</span> <span class="separator">✧</span>
+          <span>DATA VISUALIZATION</span> <span class="separator">✧</span>
+          <span>WEB DEVELOPMENT</span> <span class="separator">✧</span>
+          <span>PYTHON</span> <span class="separator">✧</span>
+          <span>MYSQL</span> <span class="separator">✧</span>
+          <span>POWER BI</span> <span class="separator">✧</span>
+          <span>DATA VISUALIZATION</span> <span class="separator">✧</span>
+          <span>WEB DEVELOPMENT</span> <span class="separator">✧</span>
+        </div>
+      </section>
+    </main>
+
+    <section class="carousel-section">
+      <div class="carousel-bg-text">PROJECTS</div>
+      <div class="carousel-container">
+        <!-- Cards with dark/black styling -->
+        <div class="card" data-index="0">
+          <div class="card-inner">
+            <div class="card-content">
+              <h3>Project One</h3>
+              <p>Data Analysis</p>
+              <div class="view-case-btn">View Project</div>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-index="1">
+          <div class="card-inner">
+            <div class="card-content">
+              <h3>Project Two</h3>
+              <p>Web Development</p>
+              <div class="view-case-btn">View Project</div>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-index="2">
+          <div class="card-inner">
+            <div class="card-content">
+              <h3>Project Three</h3>
+              <p>Python Automation</p>
+              <div class="view-case-btn">View Project</div>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-index="3">
+          <div class="card-inner">
+            <div class="card-content">
+              <h3>Project Four</h3>
+              <p>Machine Learning</p>
+              <div class="view-case-btn">View Project</div>
+            </div>
+          </div>
+        </div>
+        <div class="card" data-index="4">
+          <div class="card-inner">
+            <div class="card-content">
+              <h3>Project Five</h3>
+              <p>Power BI Dashboard</p>
+              <div class="view-case-btn">View Project</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button id="prevBtn">←</button>
+        <button id="nextBtn">→</button>
+      </div>
+    </section>
+
+    <footer class="vucko-footer">
+      <div class="vucko-top-row">
+        <div class="vucko-logo-small">SURAJ™</div>
+        <div class="vucko-location">Jaipur, Rajasthan</div>
+        <div class="vucko-nav-top">
+          <a href="#">My Projects,</a> <a href="#">About Me,</a> <a href="#">Contact</a>
+        </div>
+        <div class="vucko-circle"></div>
+      </div>
+
+      <div class="vucko-grid-main">
+        <div class="vucko-col">
+          <h3>Sitemap</h3>
+          <ul class="footer-nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">My Projects</a></li>
+            <li><a href="#">About Me</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="vucko-col">
+          <h3>Socials</h3>
+          <div class="social-links-footer">
+            <a href="https://www.instagram.com/suraj_pr2.21?igsh=eHliYXRpNjNrMDA0" target="_blank"
+              aria-label="Instagram">
+              <img src="/icons8-instagram-94.png" alt="" class="social-icon-sm"> Instagram
+            </a>
+            <a href="https://www.linkedin.com/in/suraj-prasad-a77005253/" target="_blank" aria-label="LinkedIn">
+              <img src="/icons8-linkedin-94.png" alt="" class="social-icon-sm"> LinkedIn
+            </a>
+            <a href="https://github.com/surajprasad89" target="_blank" aria-label="GitHub">
+              <img src="/icons8-github-94.png" alt="" class="social-icon-sm"> Github
+            </a>
+            <a href="https://wa.me/917665307258" target="_blank" aria-label="WhatsApp">
+              <img src="/icons8-whatsapp-94.png" alt="" class="social-icon-sm"> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-branding">SURAJ<span class="tm">™</span></div>
+
+      <div class="footer-bottom">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="back-to-top">Back to top ↑</button>
+        <span>&copy; Suraj Prasad 2026</span>
+      </div>
+    </footer>
+    </footer>
+
+
+
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
